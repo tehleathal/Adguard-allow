@@ -4,3 +4,5 @@ hubspotlinks.com
 docker.n8n.io
 safebrowsing.google.com
 token.safebrowsing.apple
+app.impact.com
+impact.com
