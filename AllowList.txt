@@ -6,3 +6,4 @@ safebrowsing.google.com
 token.safebrowsing.apple
 app.impact.com
 impact.com
+notifications.googleapis.com
